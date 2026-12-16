@@ -40,5 +40,5 @@ Systems Programming · Backend Development · Software Engineering · Cybersecur
 
 ## 📫 Contact
 
-- **[LinkedIn](www.linkedin.com/in/ismail-knina-cs)**
+- **[LinkedIn](www.linkedin.com/in/ismail-knina-cs/)**
 - **Email:**  ismail.knina.dev@gmail.com
